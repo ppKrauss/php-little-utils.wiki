@@ -1,5 +1,5 @@
 LEMBRETES
 
 * `phpdoc run -d src -t docs`
-* ppkrauss.github.io/php-little-utils/docs
-* ppkrauss.github.io/php-little-utils
+* http://ppkrauss.github.io/php-little-utils/docs
+* http://ppkrauss.github.io/php-little-utils
